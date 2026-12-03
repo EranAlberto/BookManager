@@ -1,0 +1,1 @@
+</div></main><footer class="mt-auto"><div class="container-fluid px-4 py-3 d-flex flex-wrap justify-content-between gap-2"><span>BookManager · <?= e(APP_AUTHOR) ?></span><span>PHP / MySQL · ITLA</span></div></footer></div></div><script src="<?= $base ?>assets/js/app.js"></script></body></html>

@@ -75,3 +75,7 @@ Reemplaza `TU_USUARIO` por tu usuario real. Comprueba que `config/local.php` no 
 - Bootstrap 5: https://getbootstrap.com/ (MIT).
 - PDO: https://www.php.net/manual/es/book.pdo.php
 - InfinityFree: https://forum.infinityfree.com/t/how-to-migrate-your-website-to-infinityfree/49315/
+
+## Aplicación publicada
+
+https://bookmanagereran.22web.org
